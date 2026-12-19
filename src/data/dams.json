@@ -2,63 +2,63 @@
   {
     "name": "矢木沢ダム",
     "storageRate": 98.5,
-    "observationTime": "2026/12/20 01:00:00",
-    "waterCapacity": 113818,
+    "observationTime": "2026/12/20 05:00:00",
+    "waterCapacity": 113798,
     "sourceName": "国土交通省 利根川ダム統合管理事務所"
   },
   {
     "name": "奈良俣ダム",
     "storageRate": 99.1,
-    "observationTime": "2026/12/20 01:00:00",
+    "observationTime": "2026/12/20 05:00:00",
     "waterCapacity": 84272,
     "sourceName": "国土交通省 利根川ダム統合管理事務所"
   },
   {
     "name": "藤原ダム",
-    "storageRate": 92.5,
-    "observationTime": "2026/12/20 01:00:00",
-    "waterCapacity": 28692,
+    "storageRate": 92.6,
+    "observationTime": "2026/12/20 05:00:00",
+    "waterCapacity": 28724,
     "sourceName": "国土交通省 利根川ダム統合管理事務所"
   },
   {
     "name": "相俣ダム",
-    "storageRate": 13.5,
-    "observationTime": "2026/12/20 01:00:00",
-    "waterCapacity": 2702,
+    "storageRate": 13.7,
+    "observationTime": "2026/12/20 05:00:00",
+    "waterCapacity": 2748,
     "sourceName": "国土交通省 利根川ダム統合管理事務所"
   },
   {
     "name": "薗原ダム",
     "storageRate": 0,
-    "observationTime": "2026/12/20 01:00:00",
+    "observationTime": "2026/12/20 05:00:00",
     "waterCapacity": -4285,
     "sourceName": "国土交通省 利根川ダム統合管理事務所"
   },
   {
     "name": "八ッ場ダム",
     "storageRate": 97.4,
-    "observationTime": "2026/12/20 01:00:00",
-    "waterCapacity": 87699,
+    "observationTime": "2026/12/20 05:00:00",
+    "waterCapacity": 87670,
     "sourceName": "国土交通省 利根川ダム統合管理事務所"
   },
   {
     "name": "下久保ダム",
     "storageRate": 46.6,
-    "observationTime": "2026/12/20 01:00:00",
-    "waterCapacity": 55958,
+    "observationTime": "2026/12/20 05:00:00",
+    "waterCapacity": 55939,
     "sourceName": "国土交通省 利根川ダム統合管理事務所"
   },
   {
     "name": "草木ダム",
-    "storageRate": 98.8,
-    "observationTime": "2026/12/20 01:00:00",
-    "waterCapacity": 49918,
+    "storageRate": 98.9,
+    "observationTime": "2026/12/20 05:00:00",
+    "waterCapacity": 49951,
     "sourceName": "国土交通省 利根川ダム統合管理事務所"
   },
   {
     "name": "渡良瀬貯水池",
     "storageRate": 99,
-    "observationTime": "2026/12/20 01:00:00",
+    "observationTime": "2026/12/20 05:00:00",
     "waterCapacity": 26133,
     "sourceName": "国土交通省 利根川ダム統合管理事務所"
   }
